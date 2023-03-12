@@ -49,4 +49,4 @@
 
 | 3.1  | Dinamika realizacije zahtjeva  | Upute |
 | :---: | :---: | ------------- |
-|  |  | Svi navedeni korisnički zahtjevi ostvarit će se već u prvoj inicijalnoj verziji softvera. Kasnije kako će dolaziti nadogradnja poboljšavat će se novi korisnički zahtjevi i problemi uočeni u testiranju inicijalne verzije softvera. U novijim verzijama softvera postoji mogućnost dodavanja novih značajka sustava kao i novih korisnika koji će se njime služiti.|
+|  |  | Svi navedeni korisnički zahtjevi ostvarit će se već u prvoj inicijalnoj verziji softvera. Kasnije kako će dolaziti nadogradnja poboljšavat će se novi korisnički zahtjevi i problemi uočeni u testiranju inicijalne verzije softvera. U novijim verzijama softvera postoji mogućnost dodavanja novih značajka sustava kao i novih korisnika koji će se njime služiti. Predviđeni je rad i na grafičkom izgledu kako bi u novim nadogradnjama što više približili i omogućili brži rad korisnicima. |
