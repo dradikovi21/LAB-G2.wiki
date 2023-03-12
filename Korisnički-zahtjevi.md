@@ -1,5 +1,6 @@
 ## 2. zadatak  - korisnički zahtjevi
 
+
 | 2.  | Općeniti opis |  |
 | :---: | :---: | ------------- |
 | 2.1  | Perspektiva proizvoda | Sustav vezan za kolegij Programskog inženjerstva potpuno je neovisan i samostalan i ne predstavlja dio većeg sustava. Sustav koristi tablični kalkulator i DBMS za upisivanje podataka. Radi na sustavu windows.|
@@ -9,9 +10,13 @@
 | 2.5  | Pretpostavke i ovisnost  | Kako sustav ovisi o samom sustavu windows, pretpostavljamo da promjena ili ažuriranje sustava neće dodati neke neželjene posljedice samom softverskom rješenju. Zakonske regulative kao i pravilnik fakulteta podložni su promjenama, te bi sustav trebao biti širokog aspekta za bitne promjene i obuhvaćati više promjena od jednom. |
 | 2.6  | Ostalo  | Kao dodatna značajka sustava potrebno bi bilo dodati prijavu u sustav putem korisničkom imena i lozinke. Sve stvari u sustavu trebaju biti lako dostupne, grafički jednostavno prikazane za što brži rad i upravljanje sustavom.  |
 
-| 3.  | Funkcionalni zahtjevi  |   |
+| 3.  | Funkcionalni zahtjevi  |
+| :---: | ------------- |
+| Identifikator  | 1 |
+| Zahtjev | 1 |
+| Obrazloženje  | 1 |
+| Prioritet  | 1 |
+| Izvor/Porijeklo  | 1 |
+
+| 3.1  | Dinamika realizacije zahtjeva  | Upute |
 | :---: | :---: | ------------- |
-|   |  | | 3.  | Funkcionalni zahtjevi  |   |
-| :---: | :---: | ------------- |
-|   |  | Content Cell  | |
-| 3.1  | Dinamika realizacije zahtjeva  | Content Cell  |
