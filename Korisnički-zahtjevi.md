@@ -13,10 +13,40 @@
 | 3.  | Funkcionalni zahtjevi  |
 | :---: | ------------- |
 | Identifikator  | 1 |
-| Zahtjev | 1 |
-| Obrazloženje  | 1 |
+| Zahtjev | Prijava različitih grupa korisnika u sustav pomoću korisničkog imena i lozinke, i sustav će primijeniti određenu vrstu pravila i ograničenja za tog korisnika.|
+| Obrazloženje  | Jedinstvena prijava različitih korisnika u sustav sa različitim ovlastima. |
 | Prioritet  | 1 |
-| Izvor/Porijeklo  | 1 |
+| Izvor/Porijeklo  | Korisnički zahtjevi - Model praćenja APP.pdf |
+ 
+| Identifikator  | 2 |
+| :---: | :---  |
+| Zahtjev | Upisivanje studenata u različite kolegije, zadovoljavajući pritom uvjete upisa, mogućost upisivanja jednog ili više studenata od jednom. |
+| Obrazloženje  | Vršenje upisa u kolegij putem jednostavne forme gdje sustav određuje studente, a profesor ih odabire za svoj kolegij. |
+| Prioritet  | 2 |
+| Izvor/Porijeklo  | Korisnički zahtjevi - Model praćenja APP.pdf |
+
+| Identifikator  | 3 |
+| :---: | :---  |
+| Zahtjev | Bodovanje studenta prema složenom modelu praćenja. |
+| Obrazloženje  | Unos bodova svakom studentu po aktivnostima temeljenim na modelu praćenja.|
+| Prioritet  | 3 |
+| Izvor/Porijeklo  | Korisnički zahtjevi - Model praćenja APP.pdf |
+
+| Identifikator  | 4 |
+| :---: | :---  |
+| Zahtjev | Mijenjanje modela praćenja. |
+| Obrazloženje  | Mogućnost promjene modela praćenja, aktivnosti, bodovanja za ocjenu i uvjete za ostvarivanje potpisa. |
+| Prioritet  | 2 |
+| Izvor/Porijeklo  | Korisnički zahtjevi - Model praćenja APP.pdf |
+
+| Identifikator  | 5 |
+| :---: | :---  |
+| Zahtjev | Sustav predlaže ocjenu na temelju bodova ili unosi zabranu potpisa zbog neostvarenja uvjeta. |
+| Obrazloženje  | Sustav za svakog studenta unaprijed odredi zadovoljene uvjete, te profesor može prema tome zaključiti ocjenu ili unijeti zabranu potpisa na kolegiju. |
+| Prioritet  | 4 |
+| Izvor/Porijeklo  | Korisnički zahtjevi - Model praćenja APP.pdf |
+
 
 | 3.1  | Dinamika realizacije zahtjeva  | Upute |
 | :---: | :---: | ------------- |
+|  |  | Svi navedeni korisnički zahtjevi ostvarit će se već u prvoj inicijalnoj verziji softvera. Kasnije kako će dolaziti nadogradnja poboljšavat će se novi korisnički zahtjevi i problemi uočeni u testiranju inicijalne verzije softvera. U novijim verzijama softvera postoji mogućnost dodavanja novih značajka sustava kao i novih korisnika koji će se njime služiti.|
