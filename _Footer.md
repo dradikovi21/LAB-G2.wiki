@@ -1,0 +1,1 @@
+Predložak temeljen na IEEE 830-1998 dokumentu 
