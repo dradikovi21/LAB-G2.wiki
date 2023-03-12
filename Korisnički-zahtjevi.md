@@ -11,5 +11,7 @@
 
 | 3.  | Funkcionalni zahtjevi  |   |
 | :---: | :---: | ------------- |
-|   |  | Content Cell  |
+|   |  | | 3.  | Funkcionalni zahtjevi  |   |
+| :---: | :---: | ------------- |
+|   |  | Content Cell  | |
 | 3.1  | Dinamika realizacije zahtjeva  | Content Cell  |
